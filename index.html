@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Фильтр карточек</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Фильтр карточек на JavaScript</h1>
+
+    <div class="filter-buttons">
+      <button data-filter="all" class="active">Все</button>
+      <button data-filter="nature">Природа</button>
+      <button data-filter="city">Город</button>
+      <button data-filter="animals">Животные</button>
+    </div>
+
+    <div class="cards">
+      <div class="card" data-category="nature">
+        <h3>Горы и озёра</h3>
+        <p>Спокойный пейзаж для души.</p>
+      </div>
+
+      <div class="card" data-category="city">
+        <h3>Ночной город</h3>
+        <p>Огни, движение и шум мегаполиса.</p>
+      </div>
+
+      <div class="card" data-category="animals">
+        <h3>Котик на траве</h3>
+        <p>Карточка, которая всегда в избранном.</p>
+      </div>
+
+      <div class="card" data-category="nature">
+        <h3>Закат в лесу</h3>
+        <p>Тёплое солнце и силуэты деревьев.</p>
+      </div>
+
+      <div class="card" data-category="city">
+        <h3>Улицы Парижа</h3>
+        <p>Архитектура, кофе и круассаны.</p>
+      </div>
+
+      <div class="card" data-category="animals">
+        <h3>Щенок в парке</h3>
+        <p>Пушистый аргумент в пользу прогулок.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
